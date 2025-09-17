@@ -1,6 +1,8 @@
 fastapi
-uvicorn
+uvicorn[standard]
 ultralytics
-pillow
+opencv-python-headless
 numpy
-python-multipart
+requests
+huggingface-hub
+gdown
